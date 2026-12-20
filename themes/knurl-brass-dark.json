@@ -312,155 +312,115 @@
 	"semanticHighlighting": true,
 	"semanticTokenColors": {
 		"namespace": {
-			"foreground": "#a1dacf"
+			"foreground": "#cbced0"
 		},
 		"class": {
-			"foreground": "#f48e74"
+			"foreground": "#f39875"
 		},
 		"struct": {
-			"foreground": "#f48e74"
+			"foreground": "#f39875"
 		},
 		"interface": {
-			"foreground": "#f48e74",
-			"fontStyle": "italic"
+			"foreground": "#f39875"
 		},
 		"union": {
-			"foreground": "#f48e74"
+			"foreground": "#f39875"
 		},
 		"concept": {
-			"foreground": "#f48e74",
-			"fontStyle": "italic"
+			"foreground": "#f39875"
 		},
 		"enum": {
-			"foreground": "#ffc1b1"
+			"foreground": "#f39875"
 		},
 		"type": {
-			"foreground": "#ffc1b1",
-			"fontStyle": "italic"
+			"foreground": "#f39875"
 		},
 		"typeParameter": {
-			"foreground": "#af8fdf",
-			"fontStyle": "italic"
+			"foreground": "#f39875"
 		},
 		"variable": {
 			"foreground": "#cbced0"
 		},
 		"variable.defaultLibrary": {
-			"foreground": "#a1dacf",
-			"fontStyle": "italic"
+			"foreground": "#cbced0"
 		},
 		"parameter": {
-			"foreground": "#cbced0",
-			"fontStyle": "italic"
+			"foreground": "#cbced0"
 		},
 		"property": {
-			"foreground": "#42ae9e"
+			"foreground": "#cbced0"
 		},
 		"event": {
-			"foreground": "#42ae9e",
-			"fontStyle": "italic"
+			"foreground": "#cbced0"
 		},
 		"enumMember": {
-			"foreground": "#dd81ab",
-			"fontStyle": "italic"
+			"foreground": "#6ec4bd"
 		},
 		"function": {
-			"foreground": "#689ef3"
+			"foreground": "#7ab1ed"
 		},
 		"method": {
-			"foreground": "#b3d1ff"
+			"foreground": "#7ab1ed"
 		},
 		"macro": {
-			"foreground": "#689ef3",
-			"fontStyle": "italic"
+			"foreground": "#7ab1ed"
 		},
 		"decorator": {
-			"foreground": "#af8fdf"
+			"foreground": "#7ab1ed"
 		},
 		"label": {
-			"foreground": "#d9c7f9"
+			"foreground": "#cbced0"
 		},
 		"keyword": {
 			"foreground": "#d0ac40"
 		},
 		"modifier": {
-			"foreground": "#d0ac40",
-			"fontStyle": "italic"
+			"foreground": "#d0ac40"
 		},
 		"operator": {
 			"foreground": "#acafb1"
 		},
 		"comment": {
-			"foreground": "#9a9d9f",
-			"fontStyle": "italic"
+			"foreground": "#9a9d9f"
 		},
 		"string": {
-			"foreground": "#62ae66"
+			"foreground": "#a8c06e"
 		},
 		"regexp": {
-			"foreground": "#62ae66",
-			"fontStyle": "italic"
+			"foreground": "#a8c06e"
 		},
 		"number": {
-			"foreground": "#dd81ab"
+			"foreground": "#6ec4bd"
 		},
 		"selfKeyword": {
-			"foreground": "#d0ac40",
-			"fontStyle": "italic"
+			"foreground": "#d0ac40"
 		},
 		"selfParameter": {
-			"foreground": "#d0ac40",
-			"fontStyle": "italic"
+			"foreground": "#d0ac40"
 		},
 		"boolean": {
-			"foreground": "#dd81ab"
+			"foreground": "#6ec4bd"
 		},
 		"character": {
-			"foreground": "#62ae66"
+			"foreground": "#a8c06e"
 		},
 		"escapeSequence": {
-			"foreground": "#dd81ab"
+			"foreground": "#6ec4bd"
 		},
 		"formatSpecifier": {
-			"foreground": "#dd81ab"
+			"foreground": "#6ec4bd"
 		},
 		"builtinType": {
-			"foreground": "#ffc1b1"
+			"foreground": "#f39875"
 		},
 		"typeAlias": {
-			"foreground": "#ffc1b1",
-			"fontStyle": "italic"
+			"foreground": "#f39875"
 		},
 		"lifetime": {
-			"foreground": "#af8fdf",
-			"fontStyle": "italic"
+			"foreground": "#f39875"
 		},
 		"attribute": {
-			"foreground": "#af8fdf"
-		},
-		"class.declaration": {
-			"bold": true
-		},
-		"struct.declaration": {
-			"bold": true
-		},
-		"interface.declaration": {
-			"bold": true
-		},
-		"enum.declaration": {
-			"bold": true
-		},
-		"type.declaration": {
-			"bold": true
-		},
-		"function.declaration": {
-			"bold": true
-		},
-		"method.declaration": {
-			"bold": true
-		},
-		"macro.declaration": {
-			"bold": true
+			"foreground": "#7ab1ed"
 		},
 		"*.deprecated": {
 			"strikethrough": true
@@ -474,8 +434,7 @@
 				"punctuation.definition.comment"
 			],
 			"settings": {
-				"foreground": "#9a9d9f",
-				"fontStyle": "italic"
+				"foreground": "#9a9d9f"
 			}
 		},
 		{
@@ -518,8 +477,7 @@
 				"entity.name.variable.parameter"
 			],
 			"settings": {
-				"foreground": "#cbced0",
-				"fontStyle": "italic"
+				"foreground": "#cbced0"
 			}
 		},
 		{
@@ -534,10 +492,11 @@
 				"support.type.property-name",
 				"support.type.vendored.property-name",
 				"variable.css",
-				"entity.name.variable.field"
+				"entity.name.variable.field",
+				"entity.other.attribute-name"
 			],
 			"settings": {
-				"foreground": "#42ae9e"
+				"foreground": "#cbced0"
 			}
 		},
 		{
@@ -554,7 +513,7 @@
 				"support.constant.json"
 			],
 			"settings": {
-				"foreground": "#a1dacf"
+				"foreground": "#cbced0"
 			}
 		},
 		{
@@ -583,8 +542,7 @@
 				"variable.language"
 			],
 			"settings": {
-				"foreground": "#d0ac40",
-				"fontStyle": "italic"
+				"foreground": "#d0ac40"
 			}
 		},
 		{
@@ -595,7 +553,7 @@
 				"support.constant.property-value.css"
 			],
 			"settings": {
-				"foreground": "#62ae66"
+				"foreground": "#a8c06e"
 			}
 		},
 		{
@@ -606,8 +564,7 @@
 				"constant.other.character-class"
 			],
 			"settings": {
-				"foreground": "#62ae66",
-				"fontStyle": "italic"
+				"foreground": "#a8c06e"
 			}
 		},
 		{
@@ -624,7 +581,7 @@
 				"punctuation.definition.constant.css"
 			],
 			"settings": {
-				"foreground": "#dd81ab"
+				"foreground": "#6ec4bd"
 			}
 		},
 		{
@@ -635,8 +592,7 @@
 				"variable.other.enummember"
 			],
 			"settings": {
-				"foreground": "#dd81ab",
-				"fontStyle": "italic"
+				"foreground": "#6ec4bd"
 			}
 		},
 		{
@@ -651,7 +607,7 @@
 				"entity.other.attribute-name.id.css"
 			],
 			"settings": {
-				"foreground": "#f48e74"
+				"foreground": "#f39875"
 			}
 		},
 		{
@@ -662,8 +618,7 @@
 				"entity.name.type.trait"
 			],
 			"settings": {
-				"foreground": "#f48e74",
-				"fontStyle": "italic"
+				"foreground": "#f39875"
 			}
 		},
 		{
@@ -680,7 +635,7 @@
 				"storage.type.built-in"
 			],
 			"settings": {
-				"foreground": "#ffc1b1"
+				"foreground": "#f39875"
 			}
 		},
 		{
@@ -692,8 +647,7 @@
 				"punctuation.definition.lifetime"
 			],
 			"settings": {
-				"foreground": "#af8fdf",
-				"fontStyle": "italic"
+				"foreground": "#f39875"
 			}
 		},
 		{
@@ -707,7 +661,7 @@
 				"entity.name.tag.yaml"
 			],
 			"settings": {
-				"foreground": "#42ae9e"
+				"foreground": "#cbced0"
 			}
 		},
 		{
@@ -718,7 +672,7 @@
 				"variable.function"
 			],
 			"settings": {
-				"foreground": "#689ef3"
+				"foreground": "#7ab1ed"
 			}
 		},
 		{
@@ -731,21 +685,7 @@
 				"support.function.any-method"
 			],
 			"settings": {
-				"foreground": "#b3d1ff"
-			}
-		},
-		{
-			"name": "Where functions and classes are defined",
-			"scope": [
-				"meta.definition.function entity.name.function",
-				"meta.definition.method entity.name.function",
-				"meta.function.python entity.name.function.python",
-				"meta.class.python entity.name.type.class.python",
-				"meta.class entity.name.type.class",
-				"meta.interface entity.name.type.interface"
-			],
-			"settings": {
-				"fontStyle": "bold"
+				"foreground": "#7ab1ed"
 			}
 		},
 		{
@@ -755,8 +695,7 @@
 				"entity.name.function.preprocessor"
 			],
 			"settings": {
-				"foreground": "#689ef3",
-				"fontStyle": "italic"
+				"foreground": "#7ab1ed"
 			}
 		},
 		{
@@ -765,8 +704,7 @@
 				"entity.name.type.alias"
 			],
 			"settings": {
-				"foreground": "#ffc1b1",
-				"fontStyle": "italic"
+				"foreground": "#f39875"
 			}
 		},
 		{
@@ -775,7 +713,7 @@
 				"entity.name.type.struct"
 			],
 			"settings": {
-				"foreground": "#f48e74"
+				"foreground": "#f39875"
 			}
 		},
 		{
@@ -786,11 +724,10 @@
 				"meta.decorator variable.other",
 				"punctuation.decorator",
 				"punctuation.definition.decorator",
-				"meta.attribute",
-				"entity.other.attribute-name"
+				"meta.attribute"
 			],
 			"settings": {
-				"foreground": "#af8fdf"
+				"foreground": "#7ab1ed"
 			}
 		},
 		{
@@ -799,7 +736,7 @@
 				"entity.name.label"
 			],
 			"settings": {
-				"foreground": "#d9c7f9"
+				"foreground": "#cbced0"
 			}
 		},
 		{
@@ -872,7 +809,7 @@
 				"markup.fenced_code"
 			],
 			"settings": {
-				"foreground": "#62ae66"
+				"foreground": "#a8c06e"
 			}
 		},
 		{

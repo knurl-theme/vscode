@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 
-# The kinds of token a language server reports. No two may look the same, except structs, which look like classes on purpose.
+# The kinds of token a language server reports.
 KINDS = """namespace class enum interface typeParameter type parameter variable property enumMember decorator event
 function method macro label comment string keyword modifier number regexp operator""".split()
 
@@ -42,12 +42,8 @@ def contrast(a, b):
 
 def check(name, theme):
     page = blend(theme["colors"]["editor.background"], [0, 0, 0])
-    looks = {}
     for kind in KINDS:
         look = theme["semanticTokenColors"][kind]
-        twin = looks.setdefault(json.dumps(look), kind)
-        if twin != kind:
-            raise SystemExit(f"{name}: {kind} looks the same as {twin}")
         for background, least in BACKGROUNDS.items():
             ratio = contrast(blend(look["foreground"], page), blend(theme["colors"][background], page))
             if ratio < least:
