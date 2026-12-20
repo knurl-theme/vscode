@@ -39,3 +39,27 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ needs.theme.outputs.version }}
       - run: npx --yes @vscode/vsce@4 publish --oidc --skip-duplicate --packagePath knurl.vsix
+
+  # Publishes to Open VSX. The first version needs an access token in the OVSX_PAT secret. After that a trusted
+  # publisher for this file can take over, and the secret can go. Set the repository variable OPEN_VSX to true to start.
+  open-vsx:
+    needs: theme
+    if: vars.OPEN_VSX == 'true' && (needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      OVSX_PAT: ${{ secrets.OVSX_PAT }}
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --pattern knurl.vsix
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.theme.outputs.version }}
+      - name: Create the namespace if it is new
+        if: env.OVSX_PAT != ''
+        run: curl --silent --fail --output /dev/null https://open-vsx.org/api/knurl-theme || npx --yes ovsx@1 create-namespace knurl-theme
+      - run: npx --yes ovsx@1 publish knurl.vsix --skip-duplicate
