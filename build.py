@@ -6,8 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 
-# The kinds of token a language server reports. No two may look the same.
-KINDS = """namespace class enum interface struct typeParameter type parameter variable property enumMember decorator event
+# The kinds of token a language server reports. No two may look the same, except structs, which look like classes on purpose.
+KINDS = """namespace class enum interface typeParameter type parameter variable property enumMember decorator event
 function method macro label comment string keyword modifier number regexp operator""".split()
 
 # Backgrounds that code can sit on, and the least WCAG contrast every kind of token must keep there.
@@ -18,9 +18,9 @@ BACKGROUNDS = {
     "diffEditor.removedLineBackground": 4.5,
     "diffEditor.insertedTextBackground": 4,
     "diffEditor.removedTextBackground": 4,
-    "editor.selectionBackground": 3.5,
+    "editor.selectionBackground": 4,
     "editor.findMatchBackground": 3.5,
-    "editor.findMatchHighlightBackground": 3.5,
+    "editor.findMatchHighlightBackground": 4,
 }
 
 
@@ -65,6 +65,7 @@ for accent, modes in palette["accent"].items():
     for mode, shades in modes.items():
         colors = grays | {name: color["hex"] for name, color in shades.items()}
         colors |= {name: color[mode]["hex"] for name, color in palette["signal"].items()}
+        colors["highlight"] = palette["highlight"][mode]["hex"]
         # A role names another color, or is a hex of its own.
         colors |= {role: colors.get(value, value) for role, value in roles[mode].items()}
         name = f"Knurl {accent.title()} {mode.title()}"

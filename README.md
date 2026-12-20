@@ -15,7 +15,7 @@ To install it by hand, download `knurl.vsix` from the [latest release](https://g
 ## Details
 
 - **Accent.** Cobalt, Copper, Garnet or Malachite leads: keywords, links, buttons and the cursor. The rest of the window is gray.
-- **Code.** Strings, numbers, types, properties and functions each have a quiet color of their own. Every kind of token a language server reports looks different from the others.
+- **Code.** Strings, numbers, types, properties and functions each have a quiet color of their own. Almost every kind of token a language server reports looks different from the others; structs match classes.
 - **Contrast.** Code stays readable on the current line, selections, search matches and diffs. The build checks it.
 
 ## Develop
