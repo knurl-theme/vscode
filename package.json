@@ -1,0 +1,80 @@
+{
+	"name": "knurl",
+	"displayName": "Knurl",
+	"description": "Mid-century modernism for the working desk.",
+	"version": "1.0.0",
+	"publisher": "knurl-theme",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/knurl-theme/vscode.git"
+	},
+	"bugs": {
+		"url": "https://github.com/knurl-theme/vscode/issues"
+	},
+	"homepage": "https://github.com/knurl-theme/vscode#readme",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color-theme",
+		"light",
+		"dark",
+		"minimal",
+		"neutral",
+		"mid-century"
+	],
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#161617",
+		"theme": "dark"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Knurl Cobalt Light",
+				"uiTheme": "vs",
+				"path": "./themes/knurl-cobalt-light.json"
+			},
+			{
+				"label": "Knurl Cobalt Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/knurl-cobalt-dark.json"
+			},
+			{
+				"label": "Knurl Copper Light",
+				"uiTheme": "vs",
+				"path": "./themes/knurl-copper-light.json"
+			},
+			{
+				"label": "Knurl Copper Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/knurl-copper-dark.json"
+			},
+			{
+				"label": "Knurl Garnet Light",
+				"uiTheme": "vs",
+				"path": "./themes/knurl-garnet-light.json"
+			},
+			{
+				"label": "Knurl Garnet Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/knurl-garnet-dark.json"
+			},
+			{
+				"label": "Knurl Malachite Light",
+				"uiTheme": "vs",
+				"path": "./themes/knurl-malachite-light.json"
+			},
+			{
+				"label": "Knurl Malachite Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/knurl-malachite-dark.json"
+			}
+		]
+	}
+}

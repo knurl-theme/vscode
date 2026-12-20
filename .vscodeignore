@@ -1,0 +1,7 @@
+.github/**
+.gitignore
+src/**
+build.py
+palette.json
+screenshot.png
+**/__pycache__/**

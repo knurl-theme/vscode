@@ -1,0 +1,25 @@
+# Knurl
+
+Mid-century modernism for the working desk. A theme for [Visual Studio Code](https://code.visualstudio.com), in light and dark.
+
+![The same file in four windows: Cobalt and Garnet in light, Copper and Malachite in dark](https://raw.githubusercontent.com/knurl-theme/vscode/main/screenshot.png)
+
+## Install
+
+Download `knurl.vsix` from the [latest release](https://github.com/knurl-theme/vscode/releases/latest). In the Extensions view, open the **⋯** menu and choose **Install from VSIX…**.
+
+Then run **Preferences: Color Theme** and pick a Knurl theme. To follow your system, turn on **Window: Auto Detect Color Scheme** and choose a preferred light and dark theme.
+
+## Details
+
+- **Accent.** Cobalt, Copper, Garnet or Malachite leads: keywords, links, buttons and the cursor. The rest of the window is gray.
+- **Code.** Strings, numbers, types, properties and functions each have a quiet color of their own. Every kind of token a language server reports looks different from the others.
+- **Contrast.** Code stays readable on the current line, selections, search matches and diffs. The build checks it.
+
+## Develop
+
+Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the theme from the palette, raises the version and publishes the release.
+
+## License
+
+[MIT](LICENSE)

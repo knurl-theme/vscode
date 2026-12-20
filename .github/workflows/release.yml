@@ -1,0 +1,41 @@
+# Rebuilds from the Knurl palette every hour and on every push, and releases when something changed.
+name: Release
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+concurrency: release
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  theme:
+    uses: knurl-theme/palette/.github/workflows/theme.yml@main
+    with:
+      manifest: package.json
+      published: "themes package.json icon.png README.md LICENSE"
+      package: npx --yes @vscode/vsce@4 package --out knurl.vsix
+      assets: knurl.vsix
+
+  # Skipped until the Marketplace trusts this workflow; then set the repository variable MARKETPLACE to true.
+  marketplace:
+    needs: theme
+    if: vars.MARKETPLACE == 'true' && (needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --pattern knurl.vsix
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.theme.outputs.version }}
+      - run: npx --yes @vscode/vsce@4 publish --oidc --skip-duplicate --packagePath knurl.vsix
