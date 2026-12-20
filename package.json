@@ -42,44 +42,44 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "Knurl Cobalt Light",
+				"label": "Knurl Poster Light",
 				"uiTheme": "vs",
-				"path": "./themes/knurl-cobalt-light.json"
+				"path": "./themes/knurl-poster-light.json"
 			},
 			{
-				"label": "Knurl Cobalt Dark",
+				"label": "Knurl Poster Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/knurl-cobalt-dark.json"
+				"path": "./themes/knurl-poster-dark.json"
 			},
 			{
-				"label": "Knurl Copper Light",
+				"label": "Knurl Brass Light",
 				"uiTheme": "vs",
-				"path": "./themes/knurl-copper-light.json"
+				"path": "./themes/knurl-brass-light.json"
 			},
 			{
-				"label": "Knurl Copper Dark",
+				"label": "Knurl Brass Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/knurl-copper-dark.json"
+				"path": "./themes/knurl-brass-dark.json"
 			},
 			{
-				"label": "Knurl Garnet Light",
+				"label": "Knurl Enamel Light",
 				"uiTheme": "vs",
-				"path": "./themes/knurl-garnet-light.json"
+				"path": "./themes/knurl-enamel-light.json"
 			},
 			{
-				"label": "Knurl Garnet Dark",
+				"label": "Knurl Enamel Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/knurl-garnet-dark.json"
+				"path": "./themes/knurl-enamel-dark.json"
 			},
 			{
-				"label": "Knurl Malachite Light",
+				"label": "Knurl Patina Light",
 				"uiTheme": "vs",
-				"path": "./themes/knurl-malachite-light.json"
+				"path": "./themes/knurl-patina-light.json"
 			},
 			{
-				"label": "Knurl Malachite Dark",
+				"label": "Knurl Patina Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/knurl-malachite-dark.json"
+				"path": "./themes/knurl-patina-dark.json"
 			}
 		]
 	}
