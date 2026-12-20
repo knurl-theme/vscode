@@ -22,7 +22,7 @@ jobs:
   # Publishes through the Marketplace's trusted publishing policy for this file.
   marketplace:
     needs: theme
-    if: needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch'
+    if: needs.theme.outputs.released == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -40,7 +40,7 @@ jobs:
   # Publishes to Open VSX with the access token in the OVSX_PAT secret.
   open-vsx:
     needs: theme
-    if: needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch'
+    if: needs.theme.outputs.released == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
