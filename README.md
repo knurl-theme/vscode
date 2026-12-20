@@ -12,6 +12,26 @@ Then run **Preferences: Color Theme** and pick a Knurl theme. To follow your sys
 
 To install it by hand, download `knurl.vsix` from the [latest release](https://github.com/knurl-theme/vscode/releases/latest). In the Extensions view, open the **⋯** menu and choose **Install from VSIX…**.
 
+## Use on a website
+
+[Shiki](https://shiki.style) reads the same theme files, so sites built with it, Astro or VitePress can show code in Knurl. Add this repository as a package:
+
+```sh
+npm install github:knurl-theme/vscode
+```
+
+Then pass a light and a dark theme to Shiki:
+
+```js
+import { codeToHtml } from 'shiki'
+import light from 'knurl/themes/knurl-cobalt-light.json' with { type: 'json' }
+import dark from 'knurl/themes/knurl-cobalt-dark.json' with { type: 'json' }
+
+const html = await codeToHtml('const a = 1', { lang: 'js', themes: { light, dark } })
+```
+
+In Astro, set `markdown.shikiConfig.themes` to `{ light, dark }`. In VitePress, set `markdown.theme` to the same.
+
 ## Details
 
 - **Accent.** Cobalt, Copper, Garnet or Malachite leads: keywords, links, buttons and the cursor. The rest of the window is gray.
