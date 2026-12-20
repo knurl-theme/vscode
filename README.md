@@ -39,7 +39,7 @@ In Astro, set `markdown.shikiConfig.themes` to `{ light, dark }`. In VitePress, 
 
 ## Details
 
-- **Siblings.** Poster, Brass, Enamel or Patina. Each one's color leads: keywords, links, buttons and selection. The rest of the window is gray.
+- **Themes.** Poster, Brass, Enamel or Patina. Each theme's main color is used for keywords, links, buttons and selection. The rest of the window is gray.
 - **Code.** Strings, numbers, types, properties and functions each have a quiet color of their own. Almost every kind of token a language server reports looks different from the others; structs match classes.
 - **Contrast.** Code stays readable on the current line, selections, search matches and diffs. The build checks it.
 
