@@ -346,7 +346,7 @@
 			"foreground": "#3d3d3d"
 		},
 		"variable.defaultLibrary": {
-			"foreground": "#4c4c4c",
+			"foreground": "#00574d",
 			"fontStyle": "italic"
 		},
 		"parameter": {
@@ -354,10 +354,10 @@
 			"fontStyle": "italic"
 		},
 		"property": {
-			"foreground": "#4c4c4c"
+			"foreground": "#027064"
 		},
 		"event": {
-			"foreground": "#4c4c4c",
+			"foreground": "#027064",
 			"fontStyle": "italic"
 		},
 		"enumMember": {
@@ -365,13 +365,13 @@
 			"fontStyle": "italic"
 		},
 		"function": {
-			"foreground": "#1f60c4"
+			"foreground": "#b33b00"
 		},
 		"method": {
-			"foreground": "#294c84"
+			"foreground": "#7d3820"
 		},
 		"macro": {
-			"foreground": "#1f60c4",
+			"foreground": "#b33b00",
 			"fontStyle": "italic"
 		},
 		"decorator": {
@@ -395,10 +395,10 @@
 			"fontStyle": "italic"
 		},
 		"string": {
-			"foreground": "#b33b00"
+			"foreground": "#1f60c5"
 		},
 		"regexp": {
-			"foreground": "#b33b00",
+			"foreground": "#1f60c5",
 			"fontStyle": "italic"
 		},
 		"number": {
@@ -416,7 +416,7 @@
 			"foreground": "#ad3374"
 		},
 		"character": {
-			"foreground": "#b33b00"
+			"foreground": "#1f60c5"
 		},
 		"escapeSequence": {
 			"foreground": "#ad3374"
@@ -537,7 +537,7 @@
 				"entity.name.variable.field"
 			],
 			"settings": {
-				"foreground": "#4c4c4c"
+				"foreground": "#027064"
 			}
 		},
 		{
@@ -554,7 +554,7 @@
 				"support.constant.json"
 			],
 			"settings": {
-				"foreground": "#4c4c4c"
+				"foreground": "#00574d"
 			}
 		},
 		{
@@ -595,18 +595,21 @@
 				"support.constant.property-value.css"
 			],
 			"settings": {
-				"foreground": "#b33b00"
+				"foreground": "#1f60c5"
 			}
 		},
 		{
 			"name": "Regular expressions",
 			"scope": [
 				"string.regexp",
+				"string.regexp keyword",
+				"string.regexp constant",
+				"string.regexp punctuation",
 				"punctuation.definition.string.begin.regexp",
 				"constant.other.character-class"
 			],
 			"settings": {
-				"foreground": "#b33b00",
+				"foreground": "#1f60c5",
 				"fontStyle": "italic"
 			}
 		},
@@ -707,7 +710,7 @@
 				"entity.name.tag.yaml"
 			],
 			"settings": {
-				"foreground": "#4c4c4c"
+				"foreground": "#027064"
 			}
 		},
 		{
@@ -718,7 +721,7 @@
 				"variable.function"
 			],
 			"settings": {
-				"foreground": "#1f60c4"
+				"foreground": "#b33b00"
 			}
 		},
 		{
@@ -731,7 +734,7 @@
 				"support.function.any-method"
 			],
 			"settings": {
-				"foreground": "#294c84"
+				"foreground": "#7d3820"
 			}
 		},
 		{
@@ -755,7 +758,7 @@
 				"entity.name.function.preprocessor"
 			],
 			"settings": {
-				"foreground": "#1f60c4",
+				"foreground": "#b33b00",
 				"fontStyle": "italic"
 			}
 		},
@@ -872,7 +875,7 @@
 				"markup.fenced_code"
 			],
 			"settings": {
-				"foreground": "#b33b00"
+				"foreground": "#1f60c5"
 			}
 		},
 		{
