@@ -3,5 +3,5 @@
 src/**
 build.py
 palette.json
-screenshot*.png
+docs/**
 **/__pycache__/**
