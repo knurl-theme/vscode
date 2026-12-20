@@ -52,14 +52,14 @@
 				"path": "./themes/knurl-poster-dark.json"
 			},
 			{
-				"label": "Knurl Plywood Light",
+				"label": "Knurl Brass Light",
 				"uiTheme": "vs",
-				"path": "./themes/knurl-plywood-light.json"
+				"path": "./themes/knurl-brass-light.json"
 			},
 			{
-				"label": "Knurl Plywood Dark",
+				"label": "Knurl Brass Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/knurl-plywood-dark.json"
+				"path": "./themes/knurl-brass-dark.json"
 			},
 			{
 				"label": "Knurl Enamel Light",
@@ -72,14 +72,14 @@
 				"path": "./themes/knurl-enamel-dark.json"
 			},
 			{
-				"label": "Knurl Gouache Light",
+				"label": "Knurl Patina Light",
 				"uiTheme": "vs",
-				"path": "./themes/knurl-gouache-light.json"
+				"path": "./themes/knurl-patina-light.json"
 			},
 			{
-				"label": "Knurl Gouache Dark",
+				"label": "Knurl Patina Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/knurl-gouache-dark.json"
+				"path": "./themes/knurl-patina-dark.json"
 			}
 		]
 	}

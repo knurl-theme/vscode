@@ -4,8 +4,8 @@ Mid-century modernism for the working desk. A theme for [Visual Studio Code](htt
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/vscode/main/docs/screenshots/cobalt-dark.webp">
-    <img src="https://raw.githubusercontent.com/knurl-theme/vscode/main/docs/screenshots/cobalt-light.webp" alt="VS Code in Knurl Cobalt">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/vscode/main/docs/screenshots/poster-dark.webp">
+    <img src="https://raw.githubusercontent.com/knurl-theme/vscode/main/docs/screenshots/poster-light.webp" alt="VS Code in Knurl Poster">
   </picture>
 </a>
 
@@ -29,8 +29,8 @@ Then pass a light and a dark theme to Shiki:
 
 ```js
 import { codeToHtml } from 'shiki'
-import light from 'knurl/themes/knurl-cobalt-light.json' with { type: 'json' }
-import dark from 'knurl/themes/knurl-cobalt-dark.json' with { type: 'json' }
+import light from 'knurl/themes/knurl-poster-light.json' with { type: 'json' }
+import dark from 'knurl/themes/knurl-poster-dark.json' with { type: 'json' }
 
 const html = await codeToHtml('const a = 1', { lang: 'js', themes: { light, dark } })
 ```
@@ -39,7 +39,7 @@ In Astro, set `markdown.shikiConfig.themes` to `{ light, dark }`. In VitePress, 
 
 ## Details
 
-- **Accent.** Cobalt, Copper, Garnet or Malachite leads: keywords, links, buttons and the cursor. The rest of the window is gray.
+- **Siblings.** Poster, Brass, Enamel or Patina. Each one's color leads: keywords, links, buttons and selection. The rest of the window is gray.
 - **Code.** Strings, numbers, types, properties and functions each have a quiet color of their own. Almost every kind of token a language server reports looks different from the others; structs match classes.
 - **Contrast.** Code stays readable on the current line, selections, search matches and diffs. The build checks it.
 
