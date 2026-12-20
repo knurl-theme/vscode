@@ -1,17 +1,14 @@
-# Rebuilds from the Knurl palette every hour and on every push, and releases when something changed.
+# Rebuilds from the Knurl palette when the palette changes or this repository is pushed, and releases when something changed.
 name: Release
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "37 * * * *"
   workflow_dispatch:
 
 concurrency: release
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
   theme:
@@ -22,10 +19,10 @@ jobs:
       package: npx --yes @vscode/vsce@4 package --out knurl.vsix
       assets: knurl.vsix
 
-  # Publishes through the Marketplace's trusted publishing policy for this file. Set the repository variable MARKETPLACE to false to pause it.
+  # Publishes through the Marketplace's trusted publishing policy for this file.
   marketplace:
     needs: theme
-    if: vars.MARKETPLACE == 'true' && (needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch')
+    if: needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -40,17 +37,13 @@ jobs:
           VERSION: ${{ needs.theme.outputs.version }}
       - run: npx --yes @vscode/vsce@4 publish --oidc --skip-duplicate --packagePath knurl.vsix
 
-  # Publishes to Open VSX. The first version needs an access token in the OVSX_PAT secret. After that a trusted
-  # publisher for this file can take over, and the secret can go. Set the repository variable OPEN_VSX to true to start.
+  # Publishes to Open VSX with the access token in the OVSX_PAT secret.
   open-vsx:
     needs: theme
-    if: vars.OPEN_VSX == 'true' && (needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch')
+    if: needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      id-token: write
-    env:
-      OVSX_PAT: ${{ secrets.OVSX_PAT }}
     steps:
       - uses: actions/setup-node@v7
         with:
@@ -59,7 +52,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ needs.theme.outputs.version }}
-      - name: Create the namespace if it is new
-        if: env.OVSX_PAT != ''
-        run: curl --silent --fail --output /dev/null https://open-vsx.org/api/knurl-theme || npx --yes ovsx@1 create-namespace knurl-theme
       - run: npx --yes ovsx@1 publish knurl.vsix --skip-duplicate
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
