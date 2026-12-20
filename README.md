@@ -1,4 +1,4 @@
-# Knurl
+# Knurl for VS Code
 
 Mid-century modernism for the working desk. A theme for [Visual Studio Code](https://code.visualstudio.com), in light and dark.
 
