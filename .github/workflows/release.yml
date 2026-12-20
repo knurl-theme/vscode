@@ -37,13 +37,14 @@ jobs:
           VERSION: ${{ needs.theme.outputs.version }}
       - run: npx --yes @vscode/vsce@4 publish --oidc --skip-duplicate --packagePath knurl.vsix
 
-  # Publishes to Open VSX with the access token in the OVSX_PAT secret.
+  # Publishes through the Open VSX trusted publisher registered for this file.
   open-vsx:
     needs: theme
     if: needs.theme.outputs.released == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      id-token: write
     steps:
       - uses: actions/setup-node@v7
         with:
@@ -52,6 +53,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ needs.theme.outputs.version }}
-      - run: npx --yes ovsx@1 publish knurl.vsix --skip-duplicate
-        env:
-          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+      - run: npx --yes ovsx@1 publish knurl.vsix --trusted-publishing --skip-duplicate
