@@ -6,9 +6,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 
-# The kinds of token a language server reports. No two may look the same, except structs, which look like classes on purpose.
+# The kinds of token a language server reports. No two may look the same, except structs, which look like classes on purpose,
+# and operators, which read as plain text.
 KINDS = """namespace class enum interface typeParameter type parameter variable property enumMember decorator event
-function method macro label comment string keyword modifier number regexp operator""".split()
+function method macro label comment string keyword modifier number regexp""".split()
 
 # Backgrounds that code can sit on, and the least WCAG contrast every kind of token must keep there.
 BACKGROUNDS = {
