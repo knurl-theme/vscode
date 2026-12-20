@@ -2,7 +2,12 @@
 
 Mid-century modernism for the working desk. A theme for [Visual Studio Code](https://code.visualstudio.com), in light and dark.
 
-![The same file in four windows: Cobalt and Garnet in light, Copper and Malachite in dark](https://raw.githubusercontent.com/knurl-theme/vscode/main/screenshot.png)
+<a href="https://knurl-theme.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/vscode/main/screenshot-dark.png">
+    <img src="https://raw.githubusercontent.com/knurl-theme/vscode/main/screenshot.png" alt="VS Code in Knurl Cobalt">
+  </picture>
+</a>
 
 ## Install
 
