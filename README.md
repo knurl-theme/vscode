@@ -6,9 +6,11 @@ Mid-century modernism for the working desk. A theme for [Visual Studio Code](htt
 
 ## Install
 
-Download `knurl.vsix` from the [latest release](https://github.com/knurl-theme/vscode/releases/latest). In the Extensions view, open the **⋯** menu and choose **Install from VSIX…**.
+Get [Knurl Theme](https://marketplace.visualstudio.com/items?itemName=knurl-theme.knurl) from the Marketplace, or search for "Knurl Theme" in the Extensions view.
 
 Then run **Preferences: Color Theme** and pick a Knurl theme. To follow your system, turn on **Window: Auto Detect Color Scheme** and choose a preferred light and dark theme.
+
+To install it by hand, download `knurl.vsix` from the [latest release](https://github.com/knurl-theme/vscode/releases/latest). In the Extensions view, open the **⋯** menu and choose **Install from VSIX…**.
 
 ## Details
 
@@ -18,7 +20,7 @@ Then run **Preferences: Color Theme** and pick a Knurl theme. To follow your sys
 
 ## Develop
 
-Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the theme from the palette, raises the version and publishes the release.
+Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the theme from the palette, raises the version and publishes it here and on the Marketplace.
 
 ## License
 

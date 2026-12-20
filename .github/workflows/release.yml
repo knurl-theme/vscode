@@ -22,7 +22,7 @@ jobs:
       package: npx --yes @vscode/vsce@4 package --out knurl.vsix
       assets: knurl.vsix
 
-  # Skipped until the Marketplace trusts this workflow; then set the repository variable MARKETPLACE to true.
+  # Publishes through the Marketplace's trusted publishing policy for this file. Set the repository variable MARKETPLACE to false to pause it.
   marketplace:
     needs: theme
     if: vars.MARKETPLACE == 'true' && (needs.theme.outputs.released == 'true' || github.event_name == 'workflow_dispatch')
