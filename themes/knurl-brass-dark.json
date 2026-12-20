@@ -324,6 +324,13 @@
 			"foreground": "#f48e74",
 			"fontStyle": "italic"
 		},
+		"union": {
+			"foreground": "#f48e74"
+		},
+		"concept": {
+			"foreground": "#f48e74",
+			"fontStyle": "italic"
+		},
 		"enum": {
 			"foreground": "#ffc1b1"
 		},
@@ -609,6 +616,7 @@
 				"constant.numeric",
 				"constant.language",
 				"constant.character.escape",
+				"constant.character.entity",
 				"constant.character.format",
 				"constant.other.placeholder",
 				"keyword.other.unit",
@@ -695,6 +703,7 @@
 				"support.type.vendored.property-name",
 				"support.type.property-name.json",
 				"support.type.property-name.toml",
+				"variable.other.key.toml",
 				"entity.name.tag.yaml"
 			],
 			"settings": {
