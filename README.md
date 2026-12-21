@@ -45,7 +45,7 @@ In Astro, set `markdown.shikiConfig.themes` to `{ light, dark }`. In VitePress, 
 
 ## Develop
 
-Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the theme from the palette, raises the version and publishes it here and on the Marketplace.
+Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the theme from the palette, raises the version and publishes it here, on the Marketplace and on [Open VSX](https://open-vsx.org/extension/knurl-theme/knurl).
 
 ## License
 
