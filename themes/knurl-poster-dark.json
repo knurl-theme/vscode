@@ -339,7 +339,7 @@
 			"fontStyle": "italic"
 		},
 		"typeParameter": {
-			"foreground": "#b991f3",
+			"foreground": "#5eb663",
 			"fontStyle": "italic"
 		},
 		"variable": {
@@ -365,20 +365,20 @@
 			"fontStyle": "italic"
 		},
 		"function": {
-			"foreground": "#6ba4fd"
+			"foreground": "#b991f3"
 		},
 		"method": {
-			"foreground": "#b6d2ff"
+			"foreground": "#dcc7ff"
 		},
 		"macro": {
-			"foreground": "#6ba4fd",
+			"foreground": "#b991f3",
 			"fontStyle": "italic"
 		},
 		"decorator": {
-			"foreground": "#b991f3"
+			"foreground": "#5eb663"
 		},
 		"label": {
-			"foreground": "#dcc7ff"
+			"foreground": "#aaddaa"
 		},
 		"keyword": {
 			"foreground": "#ff8f79"
@@ -395,10 +395,10 @@
 			"fontStyle": "italic"
 		},
 		"string": {
-			"foreground": "#5eb663"
+			"foreground": "#6ba4fd"
 		},
 		"regexp": {
-			"foreground": "#5eb663",
+			"foreground": "#6ba4fd",
 			"fontStyle": "italic"
 		},
 		"number": {
@@ -416,7 +416,7 @@
 			"foreground": "#ed81b3"
 		},
 		"character": {
-			"foreground": "#5eb663"
+			"foreground": "#6ba4fd"
 		},
 		"escapeSequence": {
 			"foreground": "#ed81b3"
@@ -432,11 +432,11 @@
 			"fontStyle": "italic"
 		},
 		"lifetime": {
-			"foreground": "#b991f3",
+			"foreground": "#5eb663",
 			"fontStyle": "italic"
 		},
 		"attribute": {
-			"foreground": "#b991f3"
+			"foreground": "#5eb663"
 		},
 		"class.declaration": {
 			"bold": true
@@ -595,7 +595,7 @@
 				"support.constant.property-value.css"
 			],
 			"settings": {
-				"foreground": "#5eb663"
+				"foreground": "#6ba4fd"
 			}
 		},
 		{
@@ -609,7 +609,7 @@
 				"constant.other.character-class"
 			],
 			"settings": {
-				"foreground": "#5eb663",
+				"foreground": "#6ba4fd",
 				"fontStyle": "italic"
 			}
 		},
@@ -695,7 +695,7 @@
 				"punctuation.definition.lifetime"
 			],
 			"settings": {
-				"foreground": "#b991f3",
+				"foreground": "#5eb663",
 				"fontStyle": "italic"
 			}
 		},
@@ -721,7 +721,7 @@
 				"variable.function"
 			],
 			"settings": {
-				"foreground": "#6ba4fd"
+				"foreground": "#b991f3"
 			}
 		},
 		{
@@ -734,7 +734,7 @@
 				"support.function.any-method"
 			],
 			"settings": {
-				"foreground": "#b6d2ff"
+				"foreground": "#dcc7ff"
 			}
 		},
 		{
@@ -758,7 +758,7 @@
 				"entity.name.function.preprocessor"
 			],
 			"settings": {
-				"foreground": "#6ba4fd",
+				"foreground": "#b991f3",
 				"fontStyle": "italic"
 			}
 		},
@@ -793,7 +793,7 @@
 				"entity.other.attribute-name"
 			],
 			"settings": {
-				"foreground": "#b991f3"
+				"foreground": "#5eb663"
 			}
 		},
 		{
@@ -802,7 +802,7 @@
 				"entity.name.label"
 			],
 			"settings": {
-				"foreground": "#dcc7ff"
+				"foreground": "#aaddaa"
 			}
 		},
 		{
@@ -875,7 +875,7 @@
 				"markup.fenced_code"
 			],
 			"settings": {
-				"foreground": "#5eb663"
+				"foreground": "#6ba4fd"
 			}
 		},
 		{
