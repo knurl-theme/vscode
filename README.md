@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [Visual Studio Code](https://code.visualstudio.com), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knurl-theme/vscode/main/docs/screenshots/poster-dark.webp">
-    <img src="https://raw.githubusercontent.com/knurl-theme/vscode/main/docs/screenshots/poster-light.webp" alt="VS Code in Knurl Poster">
-  </picture>
-</a>
+[![VS Code in Knurl Poster, light and dark](https://knurl-theme.github.io/vscode/readme.webp)](https://knurl-theme.github.io/#vscode)
+
+[See all four themes](https://knurl-theme.github.io/#vscode)
 
 ## Install
 
