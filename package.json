@@ -2,7 +2,7 @@
 	"name": "knurl",
 	"displayName": "Knurl Theme",
 	"description": "Mid-century modernism for the working desk. A light and dark theme for VS Code.",
-	"version": "1.0.15",
+	"version": "1.0.16",
 	"publisher": "knurl-theme",
 	"license": "MIT",
 	"repository": {
